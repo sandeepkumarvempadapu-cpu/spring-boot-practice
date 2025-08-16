@@ -1,0 +1,20 @@
+# Build
+target/
+build/
+out/
+
+# IDE
+*.iml
+.idea/
+.project
+.classpath
+.settings/
+.vscode/
+
+# System
+.DS_Store
+*.log
+
+# Spring Boot
+*.pid
+
